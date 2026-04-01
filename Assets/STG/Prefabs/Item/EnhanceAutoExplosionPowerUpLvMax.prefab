@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &60632553886262165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9033192010496352308}
+  - component: {fileID: 3937054208712085307}
+  m_Layer: 0
+  m_Name: EnhanceAutoExplosionPowerUpLvMax
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9033192010496352308
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60632553886262165}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.9660062, y: 1.7799646, z: -0.0290741}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3937054208712085307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60632553886262165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f628b99f53d1af468bc2df55f019b2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  EnhanceName: EnhanceAutoExplosionPowerUpLvMax
+  enhanceEffects:
+  - enhanceStatus: {fileID: 11400000, guid: fa0891aa69aa3764590294a9ae3c2c36, type: 2}
+    ApplyValue: 30
+  - enhanceStatus: {fileID: 11400000, guid: 94f0050d9667b694daef6b3dcc363e1c, type: 2}
+    ApplyValue: 50
+  - enhanceStatus: {fileID: 11400000, guid: 41316e149fabbd3409570c63b0c6e1f7, type: 2}
+    ApplyValue: -20
+  - enhanceStatus: {fileID: 11400000, guid: 80686b6023d9963478ceedc8d6f3d5cd, type: 2}
+    ApplyValue: 30

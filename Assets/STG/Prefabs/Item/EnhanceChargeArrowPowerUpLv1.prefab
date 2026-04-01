@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8294707271140147282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6467607098613308065}
+  - component: {fileID: 4426169532391801938}
+  m_Layer: 0
+  m_Name: EnhanceChargeArrowPowerUpLv1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6467607098613308065
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8294707271140147282}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.9660062, y: 1.7799646, z: -0.0290741}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4426169532391801938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8294707271140147282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f628b99f53d1af468bc2df55f019b2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  EnhanceName: EnhanceChargeArrowPowerUpLv1
+  enhanceEffects:
+  - enhanceStatus: {fileID: 11400000, guid: e6a9f60660a8b364c8c5e734be4456e7, type: 2}
+    ApplyValue: 20
+  - enhanceStatus: {fileID: 11400000, guid: c54cd9c9076e96841ab1c2c1d2fbc3dd, type: 2}
+    ApplyValue: 1.5
+  - enhanceStatus: {fileID: 11400000, guid: 82b6221ad1fb5fc46ba6a6e6bcb206a4, type: 2}
+    ApplyValue: 1.5
